@@ -1,10 +1,10 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-fr\catalogue (filex 0.61.2) — 7518 strings (1550 of them the server's: emails, public pages, notifications)
-  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
+  catalogue : /var/lib/filex-langpacks/filex-lang-fr/catalogue (filex 0.61.3+b00e182b) — 7540 strings (1572 of them the server's: emails, public pages, notifications)
+  syntax    : built-in checker (vue-i18n parser not installed)
   pack      : filex-app.json (filex-app.json)
 
-[fr] 100% translated — 7518 of 7518 strings; the other 0 show in English
+[fr] 100% translated — 7540 of 7540 strings; the other 0 show in English
   219 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   13 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
@@ -13,16 +13,16 @@ filex language-pack validator
   English source : catalogue (catalogue in this repository)
                    admin panel (vue-i18n)             3797 strings
                    explorer (plain {var})             2403 strings
-                   server (mails, public pages)       1550 strings
-                   232 keys exist in both catalogues -> 7518 strings
+                   server (mails, public pages)       1572 strings
+                   232 keys exist in both catalogues -> 7540 strings
   plurals        : one, other — 6 extra form key(s) beyond the catalogue
-  pack           : translations\fr.json  (7524 strings)
-  syntax check   : @intlify/message-compiler 9.14.5 (the parser vue-i18n uses)
+  pack           : translations/fr.json  (7546 strings)
+  syntax check   : regex fallback (vue-i18n compiler not found)
 
 Keys shared by both catalogues: 232 (one flat pack value serves both).
   identical English in both: 232
 
-Size: 615022 bytes of keys + values (limit 1048576).
+Size: 617292 bytes of keys + values (limit 1048576).
 Errors  : 0 (none)
-Warnings: 82 (TYPO=82)
+Warnings: 85 (TYPO=85)
 Consistency: 84 short English labels translated more than one way (see below)
