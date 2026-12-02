@@ -244,6 +244,9 @@ const IDENTICAL_OK = new Set([
   'server.sync.time.hours', // {hours} h {minutes} min
   'server.sync.time.minutes', // {minutes} min
   'server.sync.time.seconds', // {seconds} s
+  // the transfer rate of uploads and copies (v0.63.0): "/s" is the unit symbol in every language
+  'opc.rate', // {size}/s
+  'pendingOps.rate', // {size}/s
 ]);
 function identicalAllowed(key, en) {
   if (IDENTICAL_OK.has(key)) return true;
