@@ -1,7 +1,7 @@
 {
   "name": "filex-lang-fr",
   "private": true,
-  "version": "0.1.25",
+  "version": "0.1.26",
   "description": "The filex interface in French, as a filex language pack.",
   "license": "MIT",
   "type": "module",
