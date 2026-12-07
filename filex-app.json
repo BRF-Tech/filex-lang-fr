@@ -5870,6 +5870,8 @@
       "server.public.pin_wrong": "PIN incorrect - réessayez.",
       "server.public.request_full": "Tout ce qui était demandé a été reçu",
       "server.public.served_by": "Fourni par {name}",
+      "server.public.shell_nojs": "Sans JavaScript, ce lien s’ouvre sous forme de page simple : {link}.",
+      "server.public.shell_nojs_link": "ouvrir la page simple",
       "server.public.signing_in": "Connexion en cours…",
       "server.public.sso_done_body": "Votre connexion à filex a réussi. Vous pouvez fermer cette fenêtre.",
       "server.public.sso_done_title": "Connexion réussie",
