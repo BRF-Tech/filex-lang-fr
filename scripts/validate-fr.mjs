@@ -247,6 +247,8 @@ const IDENTICAL_OK = new Set([
   // the transfer rate of uploads and copies (v0.63.0): "/s" is the unit symbol in every language
   'opc.rate', // {size}/s
   'pendingOps.rate', // {size}/s
+  // the label of the colour picker's hex field (v0.66.0): HEX names the notation in every language
+  'conn.form.lookHex', // HEX
 ]);
 function identicalAllowed(key, en) {
   if (IDENTICAL_OK.has(key)) return true;
