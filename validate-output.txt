@@ -1,7 +1,7 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-fr\catalogue (filex 0.65.1+29379a52) — 7845 strings (1644 of them the server's: emails, public pages, notifications)
-  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
+  catalogue : /home/coder/filex-lang-fr/catalogue (filex 0.66.0) — 7845 strings (1644 of them the server's: emails, public pages, notifications)
+  syntax    : built-in checker (vue-i18n parser not installed)
   pack      : filex-app.json (filex-app.json)
 
 [fr] 100% translated — 7845 of 7845 strings; the other 0 show in English
@@ -16,8 +16,8 @@ filex language-pack validator
                    server (mails, public pages)       1644 strings
                    232 keys exist in both catalogues -> 7845 strings
   plurals        : one, other — 6 extra form key(s) beyond the catalogue
-  pack           : translations\fr.json  (7851 strings)
-  syntax check   : @intlify/message-compiler 9.14.5 (the parser vue-i18n uses)
+  pack           : translations/fr.json  (7851 strings)
+  syntax check   : regex fallback (vue-i18n compiler not found)
 
 Keys shared by both catalogues: 232 (one flat pack value serves both).
   identical English in both: 232
