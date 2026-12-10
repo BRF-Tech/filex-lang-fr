@@ -1,5 +1,5 @@
 {
-  "filex": "0.67.0",
+  "filex": "0.67.0+2af4a43b",
   "about": "Every key filex has - the interface and the text the server writes. `in`: explorer (plain {name} placeholders, @ | literal) · admin (vue-i18n: write {'@'} for @) · both (no @, | or {'…'} at all) · server (emails, public pages, notifications: {name} only, and exactly the placeholders of the English). `plural`: the key takes plural forms - explorer/server: extra keys <key>_zero|_one|_two|_few|_many for the categories your language has (the plain key is `other`); admin: `|`-separated forms, one per category, in CLDR order. `plural_categories`: which categories a language has. `tr`: the Turkish reference. docs: https://docs.filex.sh/PLUGIN-KIT#writing-a-language-pack",
   "plural_categories": {
     "ar": [
@@ -45712,6 +45712,179 @@
       "syntax": "server",
       "tr": "Henüz eşitlenen klasör yok",
       "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app)."
+    },
+    "server.sync.ondemand.beside_storages": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Sunucuya gönderilmedi: burada yalnız depolama klasörleri olabilir ({name})",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.changed_on_server": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Açılırken sunucuda değişti; yeniden açın: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.conflict": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Hem burada hem sunucuda değişmişti: ikisi de tutuldu, sizinki {name} adıyla",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.connected": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Dosya Gezgini'nde gösteriliyor: dosyalar açıldıklarında indirilir",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app)."
+    },
+    "server.sync.ondemand.failed": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "{name} tamamlanamadı: {error}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "error": "why, in the engine's own words (English)",
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.fetched": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Burada açılan dosyalar indirildi",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app)."
+    },
+    "server.sync.ondemand.fetching": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Bir programın açtığı dosya indiriliyor: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file on this computer that a program opened (the first one, when several download at once)"
+      }
+    },
+    "server.sync.ondemand.freed": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Burada yer açıldı, dosya sunucuda duruyor: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.kept": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Bu cihazda tutuluyor: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.kept_edit": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Sunucuda silinmişti ama burada değişmişti; sizin sürümünüz geri gönderildi: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.kept_folder": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Sunucuda silinmişti ama burada yapılan değişiklikleri tutuyor; klasör yeniden oluşturuldu: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.name_skipped": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Burada gösterilmiyor: {name} ({error})",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "error": "why, in the engine's own words (English)",
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.other_copy": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Bu bilgisayardaki başka bir filex kopyası bu klasörü Dosya Gezgini'nde gösteriyor, bu kopya ona dokunmuyor",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app)."
+    },
+    "server.sync.ondemand.removed_here": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Sunucuda silindiği için burada da kaldırıldı: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.server_done": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Sunucuda da yapıldı: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.server_refused": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Sunucu burada yapılan bir değişikliği kabul etmedi; klasör yeniden sunucudaki hâliyle gösteriliyor: {error}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "error": "why, in the engine's own words (English)"
+      }
+    },
+    "server.sync.ondemand.server_retry": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Burada yapılan bir değişiklik sunucuya henüz ulaşmadı, yeniden denenecek: {error}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "error": "why, in the engine's own words (English)"
+      }
+    },
+    "server.sync.ondemand.storage_adopted": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "{name} klasörü artık depolamanın tamamını gösteriyor",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
+    },
+    "server.sync.ondemand.unavailable": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "İsteğe bağlı dosyalar kullanılamıyor: {error}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "error": "why, in the engine's own words (English)"
+      }
+    },
+    "server.sync.ondemand.uploaded": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Sunucuya gönderildi: {name}",
+      "about": "The desktop app's folder sync: what the sync engine (the filex program the app runs) reports, shown under each synced folder in the app's Settings and, for a program, in `filex sync run --json`. Short status lines; a sentence ending without a full stop is a status, like the others under the folder. `{seconds}` is the interval of the safety-net check (30 in the app).",
+      "vars": {
+        "name": "the name of the file or folder on this computer"
+      }
     },
     "server.sync.pairs_busy": {
       "in": "server",
