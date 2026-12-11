@@ -1,6 +1,6 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : G:\filex-lang-fr\catalogue (filex 0.68.0+1cc7d0b4) — 7884 strings (1668 of them the server's: emails, public pages, notifications)
+  catalogue : G:\filex-lang-fr\catalogue (filex 0.68.0+a55dbbcf) — 7884 strings (1668 of them the server's: emails, public pages, notifications)
   syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
@@ -22,7 +22,7 @@ filex language-pack validator
 Keys shared by both catalogues: 232 (one flat pack value serves both).
   identical English in both: 232
 
-Size: 659572 bytes of keys + values (limit 1048576).
+Size: 659546 bytes of keys + values (limit 1048576).
 Errors  : 0 (none)
 Warnings: 98 (TYPO=98)
 Consistency: 85 short English labels translated more than one way (see below)

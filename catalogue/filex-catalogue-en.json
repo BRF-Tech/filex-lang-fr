@@ -85,7 +85,7 @@
   "access.ui.not_shared_with_anyone_yet": "Not shared with anyone yet.",
   "access.ui.other_links": "Other links",
   "access.ui.people_with_access": "Who has access",
-  "access.ui.pin_once_hint": "This PIN is shown once. Save it now, it cannot be shown again.",
+  "access.ui.pin_once_hint": "This dialog shows the PIN only once. Save it now.",
   "access.ui.protect_with_a_pin": "Protect with a PIN",
   "access.ui.rbac_off_here": "Per-item access control is off on this storage - everyone opens it according to their role, so people added here would change nothing. Turn it on in the admin panel under Storages (this storage → Per-item access control).",
   "access.ui.recipient_lang": "Recipient's language",

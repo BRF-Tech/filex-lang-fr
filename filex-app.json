@@ -100,7 +100,7 @@
       "access.ui.not_shared_with_anyone_yet": "Partagé avec personne pour l’instant.",
       "access.ui.other_links": "Autres liens",
       "access.ui.people_with_access": "Qui a accès",
-      "access.ui.pin_once_hint": "Ce PIN n’est affiché qu’une seule fois. Enregistrez-le maintenant : il ne pourra plus être affiché.",
+      "access.ui.pin_once_hint": "Cette fenêtre n’affiche le PIN qu’une seule fois. Enregistrez-le maintenant.",
       "access.ui.protect_with_a_pin": "Protéger par un PIN",
       "access.ui.rbac_off_here": "Le contrôle d’accès par élément est désactivé sur ce stockage - chacun l’ouvre selon son rôle, si bien que les personnes ajoutées ici n’y changeraient rien. Activez-le dans le panneau d’administration, sous Stockages (ce stockage → Contrôle d’accès par élément).",
       "access.ui.recipient_lang": "Langue du destinataire",
