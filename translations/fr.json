@@ -7354,6 +7354,7 @@
   "tools.thumbs.reason.failed": "N’a pas pu être générée",
   "tools.thumbs.reason.fell_back": "Générée par {generator} après l’échec de {first}",
   "tools.thumbs.reason.no_engine": "Aucun moteur ne peut générer ce type de fichier",
+  "tools.thumbs.reason.no_glyphs": "Texte dans un système d’écriture que la police des miniatures ne peut pas afficher (chinois, japonais, coréen, arabe, …)",
   "tools.thumbs.reason.no_handler": "Tous les générateurs de ce type sont désactivés (Applications par défaut)",
   "tools.thumbs.reason.no_tool.audio": "FFmpeg n’est pas installé",
   "tools.thumbs.reason.no_tool.heic_codec": "Le décodeur HEVC de libheif n’est pas installé (libheif-plugin-libde265)",
