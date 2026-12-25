@@ -1,10 +1,10 @@
 filex-app.json is up to date.
 filex language pack validator
-  catalogue : /var/lib/filex-langpacks/filex-lang-fr/catalogue (filex 0.74.1+10fc5715) — 8108 strings (1744 of them the server's: emails, public pages, notifications)
-  syntax    : built-in checker (vue-i18n parser not installed)
+  catalogue : G:\filex-lang-fr\catalogue (filex 0.74.1+66da5fa3) — 8148 strings (1750 of them the server's: emails, public pages, notifications)
+  syntax    : @intlify/message-compiler 9.14.5 (vue-i18n's own parser)
   pack      : filex-app.json (filex-app.json)
 
-[fr] 100% translated — 8108 of 8108 strings; the other 0 show in English
+[fr] 100% translated — 8148 of 8148 strings; the other 0 show in English
   233 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   16 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
@@ -12,17 +12,17 @@ filex language pack validator
 filex language-pack validator
   English source : catalogue (catalogue in this repository)
                    admin panel (vue-i18n)             4121 strings
-                   explorer (plain {var})             2475 strings
-                   server (mails, public pages)       1744 strings
-                   232 keys exist in both catalogues -> 8108 strings
+                   explorer (plain {var})             2509 strings
+                   server (mails, public pages)       1750 strings
+                   232 keys exist in both catalogues -> 8148 strings
   plurals        : one, other — 6 extra form key(s) beyond the catalogue
-  pack           : translations/fr.json  (8114 strings)
-  syntax check   : regex fallback (vue-i18n compiler not found)
+  pack           : translations\fr.json  (8154 strings)
+  syntax check   : @intlify/message-compiler 9.14.5 (the parser vue-i18n uses)
 
 Keys shared by both catalogues: 232 (one flat pack value serves both).
   identical English in both: 232
 
-Size: 678511 bytes of keys + values (limit 1048576).
+Size: 682103 bytes of keys + values (limit 1048576).
 Errors  : 0 (none)
 Warnings: 106 (TYPO=106)
-Consistency: 94 short English labels translated more than one way (see below)
+Consistency: 95 short English labels translated more than one way (see below)
