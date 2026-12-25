@@ -13,9 +13,9 @@ data-only app (no module, nothing runs) that any filex **v0.43.0** or newer serv
 <!-- langpack:status -->
 | | |
 |---|---|
-| Version | 0.1.41, for filex 0.74.1 |
-| Catalogue | filex **0.74.1** (`catalogue/`): 8,107 strings - 3,889 admin, 2,243 explorer, 1,743 the server's, 232 drawn by both |
-| Coverage | 100 % - 8,107 of 8,107 strings, plus 6 extra plural forms |
+| Version | 0.1.42, for filex 0.74.2 |
+| Catalogue | filex **0.74.2** (`catalogue/`): 8,148 strings - 3,889 admin, 2,277 explorer, 1,750 the server's, 232 drawn by both |
+| Coverage | 100 % - 8,148 of 8,148 strings, plus 6 extra plural forms |
 | Validators | platform: 0 errors, 0 warnings; the pack's own check passes - the last run is [`validate-output.txt`](validate-output.txt) |
 <!-- /langpack:status -->
 
