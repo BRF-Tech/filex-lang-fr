@@ -1639,7 +1639,7 @@
   "conn.guide.webdav.mac.s1": "Dans le Finder, choisissez Aller → Se connecter au serveur… (⌘K).",
   "conn.guide.webdav.mac.s2": "Saisissez {url} et connectez-vous.",
   "conn.guide.webdav.mac.s3": "Authentifiez-vous avec le nom d’utilisateur et le mot de passe ci-dessus.",
-  "conn.guide.webdav.note.delete": "Une suppression via WebDAV est définitive. L’interface web place les fichiers dans la corbeille de filex ; une suppression depuis un client retire directement l’objet du stockage sous-jacent.",
+  "conn.guide.webdav.note.delete": "Une suppression va dans la corbeille de filex, comme partout ailleurs, et reste récupérable jusqu’à ce que la politique de rétention la purge.",
   "conn.guide.webdav.note.http": "Ce serveur est joignable en simple http://. Windows refusera purement et simplement d’envoyer vos identifiants, et tous les autres clients envoient votre mot de passe en clair. Placez filex derrière TLS avant de le monter.",
   "conn.guide.webdav.note.locks": "Les verrous résident dans la mémoire du serveur : ils ne survivent pas à un redémarrage et ne sont pas partagés entre les répliques. Ils existent pour satisfaire Windows et Office, pas pour arbitrer des modifications simultanées.",
   "conn.guide.webdav.note.permissions": "Vous voyez exactement ce que vous voyez dans l’interface web. La racine ne liste que les stockages que vous pouvez ouvrir, et un chemin hors de vos droits d’accès répond 404 plutôt que 403 : l’arborescence ne révèle donc jamais ce qui existe.",
