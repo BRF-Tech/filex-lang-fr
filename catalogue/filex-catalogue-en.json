@@ -5442,6 +5442,7 @@
   "server.error.reserved_any": "This name is reserved for filex’s own use. Choose another name.",
   "server.error.reserved_name": "“{name}” is reserved for filex’s own use. Choose another name.",
   "server.error.restarted": "The server restarted before this operation finished. Start it again.",
+  "server.error.restarted_partly": "The server stopped before every result was written. These are there: {files}. Starting it again writes them a second time.",
   "server.error.root_link": "A whole storage is not shared by link. Give it to people or groups instead (the storage's Access), or share a folder inside it.",
   "server.error.root_not_input": "A whole storage cannot be given to an app: choose files or folders in it.",
   "server.error.route_base_taken": "This address is already given to an app.",

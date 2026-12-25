@@ -5442,6 +5442,7 @@
   "server.error.reserved_any": "Ce nom est réservé à l’usage interne de filex. Choisissez un autre nom.",
   "server.error.reserved_name": "« {name} » est réservé à l’usage interne de filex. Choisissez un autre nom.",
   "server.error.restarted": "Le serveur a redémarré avant la fin de cette opération. Relancez-la.",
+  "server.error.restarted_partly": "Le serveur s’est arrêté avant que tous les résultats soient écrits. Ceux-ci l’ont été : {files}. Si vous relancez l’opération, ils seront écrits une seconde fois.",
   "server.error.root_link": "Un stockage entier ne se partage pas par lien. Donnez-y plutôt accès à des personnes ou à des groupes (Accès du stockage), ou partagez un dossier qu’il contient.",
   "server.error.root_not_input": "Un stockage entier ne peut pas être transmis à une application : choisissez des fichiers ou des dossiers qu’il contient.",
   "server.error.route_base_taken": "Cette adresse est déjà attribuée à une application.",
