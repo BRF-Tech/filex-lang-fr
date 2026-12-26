@@ -2227,7 +2227,6 @@
   "desktop.window.ow.apps_refresh": "Actualiser",
   "desktop.window.ow.apps_show": "Afficher les types",
   "desktop.window.ow.apps_sub_build": "Ce paquet {platform} ajoute à la liste « Ouvrir avec » les {n} types ouverts par les applications de la boutique - il ne peut les déclarer qu’au moment de sa compilation. Un double-clic ouvre le fichier lorsque l’un de vos serveurs dispose de l’application, et vous prévient lorsqu’aucun ne l’a.",
-  "desktop.window.ow.apps_sub_build_one": "Ce paquet {platform} ajoute à la liste « Ouvrir avec » le type ({n}) ouvert par les applications de la boutique - il ne peut le déclarer qu’au moment de sa compilation. Un double-clic ouvre le fichier lorsque l’un de vos serveurs dispose de l’application, et vous prévient lorsqu’aucun ne l’a.",
   "desktop.window.ow.apps_sub_dynamic": "Lorsqu’une application de l’un de vos serveurs ouvre un type de fichier, filex figure pour ce type dans la liste « Ouvrir avec » de cet ordinateur, et en disparaît dès qu’aucun serveur ne l’ouvre plus.",
   "desktop.window.ow.apps_sub_none": "Cette copie ne déclare rien au système - une exécution depuis les sources ou le .exe portable n’enregistre aucun type de fichier. Un fichier ouvert avec elle s’ouvre quand même sur le serveur dont l’application prend en charge son type.",
   "desktop.window.ow.apps_unasked": "Pas de réponse de {servers} ; les dernières informations reçues sont conservées.",

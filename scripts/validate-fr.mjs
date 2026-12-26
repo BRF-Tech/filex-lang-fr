@@ -305,7 +305,8 @@ function proseOf(s) {
     .replace(/\b(Ctrl|Cmd|Alt|Shift|Mod|Meta|Option|⌘|⌥)\+\S+/g, ' ');
 }
 function typographyIssues(s) {
-  const p = proseOf(s);
+  // The characters a name may not have are listed as they are: not prose.
+  const p = proseOf(s).replaceAll('< > : " | ? *', '');
   const out = [];
   if (/ [:;!?]/.test(p)) out.push('ordinary space before : ; ! ? (use U+00A0 before :, U+202F before ; ! ?)');
   if (/[\p{L}\p{N})»][;!?](\s|$)/u.test(p) || /[\p{L})»][:](\s|$)/u.test(p)) out.push('no space before : ; ! ?');
