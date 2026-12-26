@@ -22,7 +22,7 @@ filex language-pack validator
 Keys shared by both catalogues: 233 (one flat pack value serves both).
   identical English in both: 233
 
-Size: 787729 bytes of keys + values (limit 1048576).
+Size: 787886 bytes of keys + values (limit 1048576).
 Errors  : 0 (none)
-Warnings: 108 (TYPO=108)
+Warnings: 0 (none)
 Consistency: 104 short English labels translated more than one way (see below)

@@ -306,7 +306,7 @@ function proseOf(s) {
 }
 function typographyIssues(s) {
   // The characters a name may not have are listed as they are: not prose.
-  const p = proseOf(s).replaceAll('< > : " | ? *', '');
+  const p = proseOf(s.replace(/< >\s:\s"\s\|\s\?\s\*/g, ''));
   const out = [];
   if (/ [:;!?]/.test(p)) out.push('ordinary space before : ; ! ? (use U+00A0 before :, U+202F before ; ! ?)');
   if (/[\p{L}\p{N})»][;!?](\s|$)/u.test(p) || /[\p{L})»][:](\s|$)/u.test(p)) out.push('no space before : ; ! ?');
