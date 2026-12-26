@@ -2127,7 +2127,7 @@
       "desktop.open.nobodyOpensKinds": "Vos serveurs ouvrent : {kinds}",
       "desktop.open.nobodyOpensNone": "Vos serveurs n’ouvrent encore aucun type de fichier depuis cet ordinateur.",
       "desktop.open.nobodyOpensTitle": "Aucun de vos serveurs filex n’ouvre les fichiers .{kind}",
-      "desktop.open.nobodyOpensUnasked": "Impossible d’interroger {servers} ; réessayez lorsqu’une réponse sera possible.",
+      "desktop.open.nobodyOpensUnasked": "Impossible d’interroger {servers} ; réessayez lorsqu’une réponse sera possible.",
       "desktop.open.notFileDetail": "Ouvrez un dossier depuis la fenêtre de filex, ou conservez-le sur cet ordinateur à partir de là.",
       "desktop.open.notFileTitle": "filex ouvre des fichiers, pas des dossiers",
       "desktop.open.openFailedDetail": "Le document présent sur cet ordinateur n’a pas été touché.",
