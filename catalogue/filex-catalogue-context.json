@@ -1,5 +1,5 @@
 {
-  "filex": "0.74.3+ad3e501f",
+  "filex": "0.75.0+9aa19822",
   "about": "Every key filex has - the interface, the text the server writes and the phone and desktop apps' own. `in`: explorer (plain {name} placeholders, @ | literal) · admin (vue-i18n: write {'@'} for @) · both (no @, | or {'…'} at all) · server (emails, public pages, notifications: {name} only, and exactly the placeholders of the English) · mobile · desktop (the phone and the desktop app: written as explorer). `plural`: the key takes plural forms - explorer/server/mobile/desktop: extra keys <key>_zero|_one|_two|_few|_many for the categories your language has (the plain key is `other`); admin: `|`-separated forms, one per category, in CLDR order. `plural_categories`: which categories a language has. `tr`: the Turkish reference. docs: https://docs.filex.sh/PLUGIN-KIT#writing-a-language-pack",
   "plural_categories": {
     "ar": [
@@ -11310,6 +11310,7 @@
         "web/src/components/BuiltinRoleEditor.vue",
         "web/src/components/GlobalWebhookCard.vue",
         "web/src/components/ResetPasswordModal.vue",
+        "web/src/components/ResetTwoFactorModal.vue",
         "web/src/components/RoleEditor.vue",
         "web/src/components/StorageAccess.vue",
         "web/src/components/StoragePublicAccess.vue",
@@ -23021,6 +23022,7 @@
         "web/src/components/HeldFoldersNotice.vue",
         "web/src/components/PushKeyCard.vue",
         "web/src/components/ResetPasswordModal.vue",
+        "web/src/components/ResetTwoFactorModal.vue",
         "web/src/components/RoleEditor.vue",
         "web/src/components/SearchSettingsCard.vue",
         "web/src/components/StorageAccess.vue",
@@ -33401,6 +33403,11 @@
       "in": "admin",
       "syntax": "vue-i18n",
       "tr": "Kendi alan adı çalışmıyor"
+    },
+    "notifications.kinds.two_factor_reset": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "İki adımlı doğrulama sıfırlandı"
     },
     "notifications.kinds.update_applied": {
       "in": "admin",
@@ -44024,6 +44031,12 @@
       "tr": "güvenildi",
       "about": "Audit log: what was done to the thing, a short lower-case past participle or noun phrase (deleted, password reset), used as {verb} in server.audit.phrase (“User: deleted”)."
     },
+    "server.audit.verb.two_factor_reset": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "iki adımlı doğrulama sıfırlandı",
+      "about": "Audit log: what was done to the thing, a short lower-case past participle or noun phrase (deleted, password reset), used as {verb} in server.audit.phrase (“User: deleted”)."
+    },
     "server.audit.verb.ui_save": {
       "in": "server",
       "syntax": "server",
@@ -50810,6 +50823,21 @@
         "name": "a file or folder name, as it is on disk"
       }
     },
+    "server.notify.two_factor_reset.body": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Bir yönetici sıfırladı: {when}. Her yerde oturumunuz kapatıldı. Parolanızla oturum açıp Kullanıcı ayarları, Güvenlik bölümünden yeniden açın. Bunu siz istemediyseniz yöneticinize bildirin.",
+      "about": "The notice a person gets (the bell, a push, an email) when an administrator turned off their two-factor authentication because they lost their authenticator. A security notice: calm, factual, says what to do next. Use the names the screens have: User settings, Security.",
+      "vars": {
+        "when": "the date and time with the offset, e.g. 2026-12-25 14:05 (UTC+03:00)"
+      }
+    },
+    "server.notify.two_factor_reset.title": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "İki adımlı doğrulamanız kapatıldı",
+      "about": "The notice a person gets (the bell, a push, an email) when an administrator turned off their two-factor authentication because they lost their authenticator. A security notice: calm, factual, says what to do next. Use the names the screens have: User settings, Security."
+    },
     "server.notify.update_available.body": {
       "in": "server",
       "syntax": "server",
@@ -54954,6 +54982,42 @@
       "vars": {
         "count": "a number"
       }
+    },
+    "server.two_factor.admin_target": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Bir yöneticinin iki adımlı doğrulamasını yalnız platform işletmecisi sıfırlayabilir.",
+      "about": "Turning two-factor authentication off, one's own or as an administrator somebody else's: why it was refused. One or two sentences."
+    },
+    "server.two_factor.code_wrong": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Doğrulama kodu doğru değil.",
+      "about": "Turning two-factor authentication off, one's own or as an administrator somebody else's: why it was refused. One or two sentences."
+    },
+    "server.two_factor.not_on": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Bu hesapta iki adımlı doğrulama açık değil.",
+      "about": "Turning two-factor authentication off, one's own or as an administrator somebody else's: why it was refused. One or two sentences."
+    },
+    "server.two_factor.own_account": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Kendi iki adımlı doğrulamanızı Kullanıcı ayarları, Güvenlik bölümünden kapatın.",
+      "about": "Turning two-factor authentication off, one's own or as an administrator somebody else's: why it was refused. One or two sentences."
+    },
+    "server.two_factor.password_required": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Şu anki parolanızı yazın.",
+      "about": "Turning two-factor authentication off, one's own or as an administrator somebody else's: why it was refused. One or two sentences."
+    },
+    "server.two_factor.session_required": {
+      "in": "server",
+      "syntax": "server",
+      "tr": "Bu yalnız tarayıcınızda filex'te oturum açtığınızda yapılır; API anahtarı ya da eşleştirilmiş uygulamayla yapılamaz.",
+      "about": "Turning two-factor authentication off, one's own or as an administrator somebody else's: why it was refused. One or two sentences."
     },
     "server.unit.bytes": {
       "in": "server",
@@ -67133,6 +67197,40 @@
         "web/src/components/ResetPasswordModal.vue"
       ]
     },
+    "users.resetTwoFactor": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "İki adımlı doğrulamayı sıfırla",
+      "where": [
+        "web/src/components/ResetTwoFactorModal.vue",
+        "web/src/views/UserEdit.vue",
+        "web/src/views/Users.vue"
+      ]
+    },
+    "users.resetTwoFactorConfirm": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "\"{email}\" için iki adımlı doğrulama kapatılsın mı? Bunu yalnız isteyenin gerçekten bu kişi olduğundan emin olduktan sonra yapın. Kurtarma kodları geçersiz olur ve her yerde oturumu kapatılır. Kişi parolasıyla oturum açar ve yeniden açabilir. Kendisine haber verilir.",
+      "where": [
+        "web/src/components/ResetTwoFactorModal.vue"
+      ]
+    },
+    "users.resetTwoFactorOk": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "Bu hesapta iki adımlı doğrulama kapatıldı",
+      "where": [
+        "web/src/components/ResetTwoFactorModal.vue"
+      ]
+    },
+    "users.resetTwoFactorPassword": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "Kendi parolanız",
+      "where": [
+        "web/src/components/ResetTwoFactorModal.vue"
+      ]
+    },
     "users.roles.admin": {
       "in": "admin",
       "syntax": "vue-i18n",
@@ -68671,6 +68769,11 @@
       "in": "admin",
       "syntax": "vue-i18n",
       "tr": "Bir paylaşım bağlantısından ilk kez indirildi (yalnız oluşturanı haber istemişse)"
+    },
+    "webhooks.events.two_factor_reset": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "İki adımlı doğrulama sıfırlandı - bir yönetici, doğrulayıcısını kaybeden bir kişi için kapattı (yalnızca bunu işaretleyen hedefe gönderilir)"
     },
     "webhooks.eventsHint": {
       "in": "admin",
