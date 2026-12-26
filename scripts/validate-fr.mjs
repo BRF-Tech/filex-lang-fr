@@ -104,7 +104,8 @@ if (USE_CATALOGUE) {
   for (const [k, v] of Object.entries(en)) {
     const where = ctx[k]?.in;
     if (where === 'admin' || where === 'both') webEn[k] = v;
-    if (where === 'explorer' || where === 'both' || where === 'server') coreEn[k] = v;
+    // `desktop` and `mobile` - the apps' own screens - use the same plain grammar.
+    if (['explorer', 'both', 'server', 'desktop', 'mobile'].includes(where)) coreEn[k] = v;
     if (!where) die(`catalogue context has no "in" for ${k}`);
   }
 } else {
@@ -227,6 +228,12 @@ const KEEP_WORDS = new Set(
 );
 // Keys whose English value is also the right French, beyond what KEEP_WORDS covers.
 const IDENTICAL_OK = new Set([
+  // "Index" and "Import" are the French words too (search by meaning, import from Nextcloud)
+  'aiSearchAdmin.index.title',
+  'opc.kind.import',
+  'server.audit.resource.import',
+  'server.audit.target.import',
+  'userSettings.tabs.import',
   'app.name',
   'apiMcp.fields.usernamesPlaceholder', // sample identifiers ("work, fishapp")
   'conn.tokens.rootPlaceholder', // syntax: storage://folder
@@ -331,7 +338,7 @@ function pluralBase(key) {
   const f = formOf(key);
   if (!f || !(f.base in catEn) || !catCtx[f.base]?.plural) return null;
   const table = catCtx[f.base].in;
-  if (table !== 'explorer' && table !== 'both' && table !== 'server') return null;
+  if (!['explorer', 'both', 'server', 'desktop', 'mobile'].includes(table)) return null;
   return f;
 }
 
