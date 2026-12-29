@@ -1,5 +1,5 @@
 {
-  "filex": "0.75.0",
+  "filex": "0.75.3+dadb2e04",
   "about": "Every key filex has - the interface, the text the server writes and the phone and desktop apps' own. `in`: explorer (plain {name} placeholders, @ | literal) · admin (vue-i18n: write {'@'} for @) · both (no @, | or {'…'} at all) · server (emails, public pages, notifications: {name} only, and exactly the placeholders of the English) · mobile · desktop (the phone and the desktop app: written as explorer). `plural`: the key takes plural forms - explorer/server/mobile/desktop: extra keys <key>_zero|_one|_two|_few|_many for the categories your language has (the plain key is `other`); admin: `|`-separated forms, one per category, in CLDR order. `plural_categories`: which categories a language has. `tr`: the Turkish reference. docs: https://docs.filex.sh/PLUGIN-KIT#writing-a-language-pack",
   "plural_categories": {
     "ar": [
@@ -16432,6 +16432,18 @@
       "in": "desktop",
       "syntax": "plain",
       "tr": "Bu taslak kapatılsın mı?",
+      "about": "What the desktop app says while a file of this computer is open in filex (\"Open with filex\")."
+    },
+    "desktop.open.inVaultDetail": {
+      "in": "desktop",
+      "syntax": "plain",
+      "tr": "filex onu açmak için sunucuna bir kopya koyardı ve bu kopya şifreli olmazdı. Hiçbir şey gönderilmedi. Belgeyi bu bilgisayardaki bir programla aç ya da kasayı filex penceresinde aç.",
+      "about": "What the desktop app says while a file of this computer is open in filex (\"Open with filex\")."
+    },
+    "desktop.open.inVaultMessage": {
+      "in": "desktop",
+      "syntax": "plain",
+      "tr": "Belge, bu bilgisayarda açık olan bir kasada.",
       "about": "What the desktop app says while a file of this computer is open in filex (\"Open with filex\")."
     },
     "desktop.open.keptBesideBody": {
@@ -58678,6 +58690,14 @@
         "web/src/components/StorageLiveWatchOffer.vue"
       ]
     },
+    "storages.locationLocked": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "Bu deponun nereyi gösterdiğini yalnız platform işletmecisi değiştirebilir. Diğer ayarları siz değiştirebilirsiniz.",
+      "where": [
+        "web/src/components/StorageDriverFields.vue"
+      ]
+    },
     "storages.modeHelp.fsnotify": {
       "in": "admin",
       "syntax": "vue-i18n",
@@ -66328,6 +66348,22 @@
         "packages/core/src/components/UserSettingsDialog.vue"
       ]
     },
+    "userSettings.security.accessEnded": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "API anahtarlarınız, bağlı uygulamalarınız, SSH anahtarlarınız, S3 anahtarlarınız ve NFS dışa aktarımlarınız silindi.",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ]
+    },
+    "userSettings.security.accessOldServer": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "Parola değiştirildi. Bu sunucu diğer erişimi kapatmak için fazla eski: API anahtarlarınızı, SSH anahtarlarınızı, S3 anahtarlarınızı ve NFS dışa aktarımlarınızı Bağlantılar bölümünden kaldırın.",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ]
+    },
     "userSettings.security.devicesOldServer": {
       "in": "explorer",
       "syntax": "plain",
@@ -66353,6 +66389,22 @@
         "packages/core/src/components/UserSettingsDialog.vue"
       ]
     },
+    "userSettings.security.endAllAccess": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "Diğer bütün erişimi de kapat",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ]
+    },
+    "userSettings.security.endAllAccessHint": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "API anahtarlarınızı, bağlı uygulamalarınızı, SSH anahtarlarınızı, S3 anahtarlarınızı ve NFS dışa aktarımlarınızı siler, telefon ve bilgisayarların oturumunu kapatır. Bilgisayarınız çalındıysa ya da hesabınıza başkası girdiyse kullanın. Bunları kullanan betikler ve yedeklemeler durur.",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ]
+    },
     "userSettings.security.keysLeft": {
       "in": "explorer",
       "syntax": "plain",
@@ -66370,10 +66422,44 @@
         "packages/core/src/components/UserSettingsDialog.vue"
       ]
     },
+    "userSettings.security.nfsExportsLeft": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "{count} NFS dışa aktarımı hâlâ çalışıyor.",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ],
+      "plural": true
+    },
+    "userSettings.security.nfsExportsLeft_one": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "{count} NFS dışa aktarımı hâlâ çalışıyor.",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ]
+    },
     "userSettings.security.passwordTitle": {
       "in": "both",
       "syntax": "shared",
       "tr": "Parolayı değiştir",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ]
+    },
+    "userSettings.security.s3KeysLeft": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "{count} S3 anahtarı hâlâ çalışıyor.",
+      "where": [
+        "packages/core/src/components/UserSettingsDialog.vue"
+      ],
+      "plural": true
+    },
+    "userSettings.security.s3KeysLeft_one": {
+      "in": "explorer",
+      "syntax": "plain",
+      "tr": "{count} S3 anahtarı hâlâ çalışıyor.",
       "where": [
         "packages/core/src/components/UserSettingsDialog.vue"
       ]
@@ -66563,6 +66649,58 @@
       "where": [
         "packages/core/src/components/UserSettingsDialog.vue"
       ]
+    },
+    "users.accessKeys": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "{count} API anahtarı ya da bağlı uygulama | {count} API anahtarı ve bağlı uygulama",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ],
+      "plural": true
+    },
+    "users.accessLeft": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "Bundan sonra da hesabı açanlar: {list}.",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ]
+    },
+    "users.accessNfsExports": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "{count} NFS dışa aktarımı | {count} NFS dışa aktarımı",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ],
+      "plural": true
+    },
+    "users.accessNone": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "Bu hesabı açan başka bir şey yok: API anahtarı, bağlı uygulama, SSH anahtarı, S3 anahtarı ya da NFS dışa aktarımı bulunmuyor.",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ]
+    },
+    "users.accessS3Keys": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "{count} S3 anahtarı | {count} S3 anahtarı",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ],
+      "plural": true
+    },
+    "users.accessSshKeys": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "{count} SSH anahtarı | {count} SSH anahtarı",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ],
+      "plural": true
     },
     "users.account.approve": {
       "in": "admin",
@@ -66973,6 +67111,22 @@
         "web/src/router/index.ts"
       ]
     },
+    "users.endAllAccess": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "Diğer bütün erişimi de kapat",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ]
+    },
+    "users.endAllAccessHint": {
+      "in": "admin",
+      "syntax": "vue-i18n",
+      "tr": "Bu kişinin API anahtarlarını, bağlı uygulamalarını, SSH anahtarlarını, S3 anahtarlarını ve NFS dışa aktarımlarını siler, bunların açtığı bağlantıları keser. Çalınan bir bilgisayar ya da başkasının girdiği bir hesap içindir. Bunları kullanan betikler ve yedeklemeler durur.",
+      "where": [
+        "web/src/components/EndAllAccess.vue"
+      ]
+    },
     "users.fields.displayName": {
       "in": "both",
       "syntax": "shared",
@@ -67168,7 +67322,7 @@
     "users.resetPasswordConfirm": {
       "in": "admin",
       "syntax": "vue-i18n",
-      "tr": "\"{email}\" için yeni bir parola oluşturulsun mu? Mevcut parola geçersiz olur; bu hesapla oturum açmış tüm tarayıcı, telefon ve bilgisayarların oturumu kapanır. Kişinin kendi oluşturduğu API anahtarları çalışmayı sürdürür.",
+      "tr": "\"{email}\" için yeni bir parola oluşturulsun mu? Mevcut parola geçersiz olur; bu hesapla oturum açmış tüm tarayıcı, telefon ve bilgisayarların oturumu kapanır.",
       "where": [
         "web/src/components/ResetPasswordModal.vue"
       ]
