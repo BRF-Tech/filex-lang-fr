@@ -5,7 +5,7 @@ filex language pack validator
   pack      : filex-app.json (filex-app.json)
 
 [fr] 100% translated — 10068 of 10068 strings; the other 0 show in English
-  249 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
+  250 value(s) are identical to the English (fine for names and codes; otherwise still to translate)
   plural categories: one, other — explorer/server/mobile/desktop keys take <key>_one beside the plain key (other); admin strings take 2 | forms in that order
   31 plural key(s) lack a form for one of those categories and show the plain form for it (--plurals lists them)
   errors: 0 (none) · warnings: 0 (none)
@@ -22,7 +22,7 @@ filex language-pack validator
 Keys shared by both catalogues: 237 (one flat pack value serves both).
   identical English in both: 237
 
-Size: 860875 bytes of keys + values (limit 1048576).
+Size: 860832 bytes of keys + values (limit 1048576).
 Errors  : 0 (none)
 Warnings: 4 (REGISTER=4)
-Consistency: 119 short English labels translated more than one way (see below)
+Consistency: 115 short English labels translated more than one way (see below)
