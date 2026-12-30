@@ -1,5 +1,5 @@
 {
-  "filex": "0.75.3+c6ca1368",
+  "filex": "0.75.3+62564d24",
   "about": "Every key filex has - the interface, the text the server writes and the phone and desktop apps' own. `in`: explorer (plain {name} placeholders, @ | literal) · admin (vue-i18n: write {'@'} for @) · both (no @, | or {'…'} at all) · server (emails, public pages, notifications: {name} only, and exactly the placeholders of the English) · mobile · desktop (the phone and the desktop app: written as explorer). `plural`: the key takes plural forms - explorer/server/mobile/desktop: extra keys <key>_zero|_one|_two|_few|_many for the categories your language has (the plain key is `other`); admin: `|`-separated forms, one per category, in CLDR order. `plural_categories`: which categories a language has. `tr`: the Turkish reference. docs: https://docs.filex.sh/PLUGIN-KIT#writing-a-language-pack",
   "plural_categories": {
     "ar": [
@@ -16501,6 +16501,18 @@
       "tr": "{name} ile ilgili bir şey yapılmadı",
       "about": "What the desktop app says about the drive it attached (Mount as a drive): the titles and buttons of its notifications, and its messages."
     },
+    "desktop.drivenote.recoverNothing": {
+      "in": "desktop",
+      "syntax": "plain",
+      "tr": "Bir şey yapılmadı",
+      "about": "What the desktop app says about the drive it attached (Mount as a drive): the titles and buttons of its notifications, and its messages."
+    },
+    "desktop.drivenote.recover_account": {
+      "in": "desktop",
+      "syntax": "plain",
+      "tr": "Başka bir hesaba ya da sunucuya ait.",
+      "about": "What the desktop app says about the drive it attached (Mount as a drive): the titles and buttons of its notifications, and its messages."
+    },
     "desktop.drivenote.recover_busy": {
       "in": "desktop",
       "syntax": "plain",
@@ -16528,7 +16540,19 @@
     "desktop.drivenote.recover_none": {
       "in": "desktop",
       "syntax": "plain",
-      "tr": "Dosya artık orada değil. Hakkında zaten karar verilmiş.",
+      "tr": "Dosya artık beklemiyor. Sunucuya ulaştı ya da hakkında zaten karar verildi.",
+      "about": "What the desktop app says about the drive it attached (Mount as a drive): the titles and buttons of its notifications, and its messages."
+    },
+    "desktop.drivenote.recover_unfinished": {
+      "in": "desktop",
+      "syntax": "plain",
+      "tr": "Program kaydetmemişti: eksik olabilir. Kopya olarak yükle ya da bu bilgisayara kaydet.",
+      "about": "What the desktop app says about the drive it attached (Mount as a drive): the titles and buttons of its notifications, and its messages."
+    },
+    "desktop.drivenote.recover_unreadable": {
+      "in": "desktop",
+      "syntax": "plain",
+      "tr": "filex durduğunda henüz kaydedilmemişti, yeniden okunamıyor.",
       "about": "What the desktop app says about the drive it attached (Mount as a drive): the titles and buttons of its notifications, and its messages."
     },
     "desktop.drivenote.stoppedBody": {
